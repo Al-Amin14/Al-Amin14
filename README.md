@@ -1,12 +1,10 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Al-Amin14/Al-Amin14/12474e808b2ea97fabae631c234a9a84415408ef/assets/header.svg" alt="AL-AMIN JIHAD | AI Research Enthusiast" width="100%" />
+  <img src="https://raw.githubusercontent.com/Al-Amin14/Al-Amin14/6526090a43c1e2d09bb611bf864e0136179fa15e/assets/header.svg" alt="AL-AMIN JIHAD | AI Research Enthusiast" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Al-Amin14">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Vision+%26+Multimodal+Learning;AI+%2F+ML+%26+RAG+Explorer;Flutter+App+Developer;ASP.NET+Core+API+Developer;C%2B%2B+Game+Developer+(iGraphics)" alt="Typing SVG" />
-  </a>
+  <b>Computer Vision</b> · <b>Multimodal Learning</b> · <b>AI / ML &amp; RAG</b> · <b>Flutter</b> · <b>ASP.NET Core</b> · <b>C++</b>
 </p>
 
 ---
@@ -38,12 +36,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Al-Amin14&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Al-Amin14&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Al-Amin14&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&disable_animations=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Al-Amin14&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&disable_animations=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Al-Amin14&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Al-Amin14&theme=tokyonight&hide_border=true&disable_animations=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
@@ -53,8 +51,3 @@
 ---
 
 <p align="center"><i>"Code, learn, build, repeat." ⚡</i></p>
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36bcf7,100:6e40c9&height=120&section=footer" alt="footer" />
-</p>
