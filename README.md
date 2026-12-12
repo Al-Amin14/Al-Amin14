@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="./assets/header.svg" alt="Al-Amin | AI Research Enthusiast" width="100%" />
+  <img src="./assets/header.svg?v=3" alt="Al-Amin | AI Research Enthusiast" width="100%" />
 </p>
 
 <p align="center">
