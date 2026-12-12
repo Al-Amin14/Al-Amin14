@@ -1,7 +1,5 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Al-Amin14/Al-Amin14/6526090a43c1e2d09bb611bf864e0136179fa15e/assets/header.svg" alt="AL-AMIN JIHAD | AI Research Enthusiast" width="100%" />
-</p>
+<h1 align="center">Hi, I'm AL-AMIN JIHAD 👋</h1>
+<h3 align="center">AI Research Enthusiast</h3>
 
 <p align="center">
   <b>Computer Vision</b> · <b>Multimodal Learning</b> · <b>AI / ML &amp; RAG</b> · <b>Flutter</b> · <b>ASP.NET Core</b> · <b>C++</b>
