@@ -22,37 +22,6 @@
 
 ---
 
-## 🛠️ Tech Stack
-
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,py,js,cs,dart,html,css&perline=12" alt="languages" />
-</p>
-
-**Frontend & Mobile**
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,androidstudio&perline=12" alt="frontend" />
-</p>
-
-**Backend & Databases**
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,dotnet,mongodb,firebase&perline=12" alt="backend" />
-</p>
-
-**AI / ML**
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&perline=12" alt="ai-ml" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" height="40" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" height="40" />
-</p>
-
-**Tools & DevOps**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode,visualstudio&perline=12" alt="tools" />
-</p>
-
----
-
 ## 📌 Pinned Projects
 
 | Project | Description | Tech |
