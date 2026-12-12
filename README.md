@@ -33,21 +33,4 @@ Ahsanullah University of Science and Technology (AUST), Dhaka, Bangladesh
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Al-Amin14&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&disable_animations=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Al-Amin14&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&disable_animations=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Al-Amin14&theme=tokyonight&hide_border=true&disable_animations=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Al-Amin14&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-
----
-
 <p align="center"><i>"Code, learn, build, repeat." ⚡</i></p>
