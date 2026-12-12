@@ -86,24 +86,6 @@
 
 ---
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Al-Amin14/Al-Amin14/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Al-Amin14/Al-Amin14/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/Al-Amin14/Al-Amin14/output/github-snake.svg" />
-  </picture>
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/Al-Amin14"><img src="https://img.shields.io/badge/GitHub-Al--Amin14-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
 <p align="center"><i>"Code, learn, build, repeat." ⚡</i></p>
 
 <!-- Footer -->
