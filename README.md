@@ -53,19 +53,16 @@
 
 ---
 
-## 🚀 Featured Projects
+## 📌 Pinned Projects
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| 🧵 [**Jamdani AI**](https://github.com/Al-Amin14/Jamdani_Ai-Multimodal-Model-) | Multimodal model (image + tabular) that grades the quality of Jamdani sarees; compares intermediate and late fusion | PyTorch · MobileNetV2 · Optuna |
-| 🧠 [**AI and ML Stuff**](https://github.com/Al-Amin14/Ai-and-ML-stuff) | RAG over video lectures and PDFs, an LSTM next-word predictor, house-price and ICU mortality models | Whisper · Ollama · ChromaDB · FastAPI |
-| 🎓 [**Learnify**](https://github.com/Al-Amin14/Learnify) | LMS REST API with teacher/student roles, courses, quizzes, results and a Gemini-powered course assistant. [Live](http://learnify-911.runasp.net/) | ASP.NET Core · EF Core · SQL Server · JWT |
-| 💬 [**Real-Time Chat App**](https://github.com/Al-Amin14/ChatApplication-deployed-_mern) | MERN chat with online status and instant messaging. [Live](https://chatapplication-deployed-mern-4l41.onrender.com) | React · Node · Socket.IO · MongoDB |
-| 🧘 [**Mental Health Resque**](https://github.com/Al-Amin14/Mental-Health-Resque) | Platform connecting clients with psychologists: real-time chat, reports and community posts | MERN · Socket.IO |
-| 🚨 [**Disaster Management**](https://github.com/Al-Amin14/Disaster_management_frontend) | Location-based disaster alerts with radius filters and push notifications | React · Express · MongoDB |
-| 📹 [**Video Call App**](https://github.com/Al-Amin14/Video_And_Chat_Application) | Peer-to-peer video calling with a Socket.IO signaling server | React · WebRTC · Socket.IO |
-| 📱 [**INTRA MEDIA**](https://github.com/Al-Amin14/Android_Project-INTRA-MEDIA-) | University social app: posts, chat, marketplace, news and an alumni directory | Flutter · Firebase |
-| ⚔️ [**Hills: Action Game**](https://github.com/Al-Amin14/Game-project) | 2D fighting game with 11 super powers, 3 levels and a Demon boss | C++ · iGraphics · OpenGL |
+| 🧘 [**Mental Health Resque**](https://github.com/Al-Amin14/Mental-Health-Resque) | Mental health support platform connecting clients with psychologists: real-time chat, condition reports, community posts and well-being activities | React · Node.js · Express · MongoDB · Socket.IO |
+| 📱 [**INTRA MEDIA**](https://github.com/Al-Amin14/Android_Project-INTRA-MEDIA-) | University social app for students and alumni: posts, real-time chat, buy & sell marketplace, news feed and alumni directory | Flutter · Dart · Firebase |
+| 🎉 [**Nondan Backend**](https://github.com/tritonir/nondan_backend) | REST API for an event management platform: events, registrations, clubs and memberships, role-based access and AI features | Node.js · Express · MongoDB · JWT · Google Gen AI |
+| 🎨 [**Nondan Frontend**](https://github.com/tritonir/nondan_frontend) | Event management web app: browse and register for events, join clubs, admin panel, QR certificate verification, AI chatbot, dark/light theme | React · Vite · Tailwind CSS |
+| ☕ [**Caffe Sync**](https://github.com/Al-Amin14/Coffee_Shop_Backend_3100) | Coffee shop management system: orders, Stripe payments, invoices, inventory and customer records, with manager/customer roles. [Live](https://coffee-sync.vercel.app/) | Laravel · PHP · MySQL · React · Stripe |
+| ⚔️ [**Hills: Action Game**](https://github.com/Al-Amin14/Game-project) | 2D action fighting game with 11 super powers, 3 levels, a Demon boss and a high-score table | C++ · iGraphics · OpenGL |
 
 ---
 
