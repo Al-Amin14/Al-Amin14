@@ -1,9 +1,4 @@
 <h1 align="center">Hi, I'm AL-AMIN JIHAD 👋</h1>
-<h3 align="center">AI Research Enthusiast</h3>
-
-<p align="center">
-  <b>Computer Vision</b> · <b>Multimodal Learning</b> · <b>AI / ML &amp; RAG</b> · <b>Flutter</b> · <b>ASP.NET Core</b> · <b>C++</b>
-</p>
 
 ---
 
@@ -15,6 +10,13 @@
 - 📱 I make **mobile apps** with **Flutter + Firebase**
 - 🎮 I've built a 2D action game in **C++ with iGraphics/OpenGL**
 - ⚡ I like real-time features: **Socket.IO chat**, **WebRTC video calls**, live alerts
+
+---
+
+## 🎓 Education
+
+**Bachelor of Science in Computer Science and Engineering (CSE)**<br>
+Ahsanullah University of Science and Technology (AUST), Dhaka, Bangladesh
 
 ---
 
