@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Al-Amin14">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Deep+Learning+%26+Research+Enthusiast;AI+%2F+ML+%26+RAG+Explorer;Flutter+App+Developer;ASP.NET+Core+API+Developer;C%2B%2B+Game+Developer+(iGraphics)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Vision+%26+Multimodal+Learning;AI+%2F+ML+%26+RAG+Explorer;Flutter+App+Developer;ASP.NET+Core+API+Developer;C%2B%2B+Game+Developer+(iGraphics)" alt="Typing SVG" />
   </a>
 </p>
 
